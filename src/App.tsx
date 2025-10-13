@@ -274,14 +274,12 @@ export default function App(){
               <div className="flex items-center gap-2 mt-1">
                 <MapPin className="h-4 w-4" />{PROFILE.location}
               </div>
-              <div className="flex items-center gap-2 mt-1">
-                <Phone className="h-4 w-4" />
-                <a href={`tel:${PROFILE.phone}`} className="hover:underline">{PROFILE.phone}</a>
-              </div>
             </div>
             <div className="flex gap-2">
               <a href={PROFILE.links.linkedin} target="_blank" rel="noreferrer">
-                <Button variant="secondary" className="gap-2"><Linkedin className="h-4 w-4" /> LinkedIn</Button>
+                <Button variant="secondary" className="gap-2">
+                  <Linkedin className="h-4 w-4" /> LinkedIn
+                </Button>
               </a>
               <Button className="gap-2" onClick={() => scrollTo('#projects')}>
                 Projects <ExternalLink className="h-4 w-4" />
