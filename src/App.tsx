@@ -14,7 +14,7 @@ const PROFILE = {
   name: 'Gabriel Vieira',
   title: 'Finance Student · Asset Management & Valuation',
   location: 'Geneva, Switzerland',
-  email: 'gabriel.vieira@mail.fae.edu',
+  email: 'gabriel.de_araujo_vieira@euruni.edu',
   phone: '+55 41 99279-0720',
   photo: '/uploads/profile.png',
   links: {
