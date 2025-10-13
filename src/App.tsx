@@ -15,7 +15,7 @@ const PROFILE = {
   title: 'Finance Student · Asset Management & Valuation',
   location: 'Geneva, Switzerland',
   email: 'gabriel.de_araujo_vieira@euruni.edu',
-  phone: '+55 41 99279-0720',
+  phone: '+41 79 949 07 24',
   photo: '/uploads/profile.png',
   links: {
     linkedin: 'https://www.linkedin.com/in/',
@@ -261,16 +261,31 @@ export default function App(){
         <Card>
           <CardHeader>
             <CardTitle>Get in touch</CardTitle>
-            <p className="text-gray-600 dark:text-gray-300 text-sm">Open to finance internships in asset management, research, or consulting.</p>
+            <p className="text-gray-600 dark:text-gray-300 text-sm">
+              Open to finance internships in asset management, research, or consulting.
+            </p>
           </CardHeader>
           <CardContent className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
             <div className="text-sm text-gray-600 dark:text-gray-300">
-              <div className="flex items-center gap-2"><Mail className="h-4 w-4"/><a className="hover:underline" href={`mailto:${PROFILE.email}`}>{PROFILE.email}</a></div>
-              <div className="flex items-center gap-2 mt-1"><MapPin className="h-4 w-4"/>{PROFILE.location}</div>
+              <div className="flex items-center gap-2">
+                <Mail className="h-4 w-4" />
+                <a className="hover:underline" href={`mailto:${PROFILE.email}`}>{PROFILE.email}</a>
+              </div>
+              <div className="flex items-center gap-2 mt-1">
+                <MapPin className="h-4 w-4" />{PROFILE.location}
+              </div>
+              <div className="flex items-center gap-2 mt-1">
+                <Phone className="h-4 w-4" />
+                <a href={`tel:${PROFILE.phone}`} className="hover:underline">{PROFILE.phone}</a>
+              </div>
             </div>
             <div className="flex gap-2">
-              <a href={PROFILE.links.linkedin} target="_blank" rel="noreferrer"><Button variant="secondary" className="gap-2"><Linkedin className="h-4 w-4"/> LinkedIn</Button></a>
-              <Button className="gap-2" onClick={()=>scrollTo('#projects')}>Projects <ExternalLink className="h-4 w-4"/></Button>
+              <a href={PROFILE.links.linkedin} target="_blank" rel="noreferrer">
+                <Button variant="secondary" className="gap-2"><Linkedin className="h-4 w-4" /> LinkedIn</Button>
+              </a>
+              <Button className="gap-2" onClick={() => scrollTo('#projects')}>
+                Projects <ExternalLink className="h-4 w-4" />
+              </Button>
             </div>
           </CardContent>
         </Card>
